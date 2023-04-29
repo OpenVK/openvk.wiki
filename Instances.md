@@ -12,7 +12,7 @@ Astorium ([no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http:/
 ## Down instances
 Instance Name | Instance URL | Instance Location | Note
 --- | --- | --- | ---
-OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.co/ | 🇫🇷 | Was shut down on April 23, 2023, due to non-payment of the domain.
+OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.co/ | 🇫🇷 | Was shut down on April 23, 2023, due to non-payment of the domain name.
 
 # Key
 ## Cloudflare
