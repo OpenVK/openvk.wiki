@@ -3,6 +3,7 @@ Instance Name | Instance URL | Instance Location | [Cloudflare](#cloudflare) | N
 --- | --- | --- | --- | ---
 OpenVK (Official) | https://openvk.su/ | 🇫🇷 | 😿 |
 OpenVK (Official, alternative) | https://openvk.uk/ | 🇫🇷 | 😿 |
+OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.xyz/ | 🇫🇷 | 😿 |
 Fetbuk Social | https://social.fetbuk.ru/ | 🇷🇺 | - | Patch for [negative profile IDs](https://github.com/openvk/openvk/pull/861) is applied
 VepurOVK | https://vepurovk.xyz/ | 🇷🇺 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk) but the source code is not always updated. Usually includes the latest changes from a PRs of our repository.
 VepurOVK ([no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://vepurovk.fun/ | 🇷🇺 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk) but the source code is not always updated. Usually includes the latest changes from a PRs of our repository.
@@ -12,7 +13,7 @@ Astorium ([no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http:/
 ## Down instances
 Instance Name | Instance URL | Instance Location | Note
 --- | --- | --- | ---
-OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.co/ | 🇫🇷 | Was shut down on April 23, 2023, due to non-payment of the domain name.
+OpenVK (Official, alternative, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.co/ | 🇫🇷 | Was shut down on April 23, 2023, due to non-payment of the domain name.
 
 # Key
 ## Cloudflare
