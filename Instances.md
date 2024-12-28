@@ -6,8 +6,8 @@ OpenVK (Official, alternative) | https://openvk.su/ | 🇫🇷 | 😿 | Currentl
 OpenVK (Official, alternative) | https://openvk.uk/ | 🇫🇷 | 😿 | Currently redirecting to the [ovk.to](https://ovk.to) domain.
 OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.xyz/ | 🇫🇷 | 😿 |
 Fetbuk Social | https://social.fetbuk.ru/ | 🇷🇺 | - | Patch for [negative profile IDs](https://github.com/openvk/openvk/pull/861) is applied
-VepurOVK | https://vepurovk.xyz/ | 🇷🇺 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk) but the source code is not always updated. Usually includes the latest changes from a PRs of our repository.
-VepurOVK ([no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://vepurovk.fun/ | 🇷🇺 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk) but the source code is not always updated. Usually includes the latest changes from a PRs of our repository.
+VepurOVK | https://vepurovk.xyz/ | 🇩🇪 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk) but the source code is not always updated. Usually includes the latest changes from a PRs of our repository.
+VepurOVK ([no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://vepurovk.fun/ | 🇩🇪 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk) but the source code is not always updated. Usually includes the latest changes from a PRs of our repository.
 
 ## Down instances
 Instance Name | Instance URL | Instance Location | Note
