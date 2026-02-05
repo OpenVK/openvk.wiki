@@ -8,7 +8,7 @@ VepurOVK | https://vepurovk.xyz/ | 🇩🇪 | 😿 | [Modified engine](https://g
 ## Down instances
 Instance Name | Instance URL | Instance Location | Note
 --- | --- | --- | ---
-OpenVK (Official, alternatives) | https****://openvk.su/<br>https://openvk.uk/<br>http://openvk.co/ | 🇫🇷 | Redirected to `ovk.to` and `openvk.xyz` domains after January 8, 2024. See [here](https://t.me/openvk/2536).
+OpenVK (Official, alternatives) | https://openvk.su/<br>https://openvk.uk/<br>http://openvk.co/ | 🇫🇷 | Redirected to `ovk.to` and `openvk.xyz` domains after January 8, 2024. See [here](https://t.me/openvk/2536).
 VepurOVK ([no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://vepurovk.fun/ | 🇩🇪 | VepurOVK instance is not currently linked to this domain.
 Fetbuk Social | https://social.fetbuk.ru/ | 🇷🇺 | Unavailable
 Astorium | https://ovk.tinelix.ru/ | 🇷🇺 | https://t.me/tinelix/1399
