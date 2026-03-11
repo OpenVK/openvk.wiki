@@ -1,9 +1,10 @@
 # List
-Instance Name | Instance URL | Instance Location | [Cloudflare](#cloudflare) | Note
+Instance Name | Instance URL | Instance Location | [Cloudflare/GreyWeb](#cloudflare) | Note
 --- | --- | --- | --- | ---
 OpenVK (Official) | https://ovk.to/ | 🇩🇪 | 😿 | -
 OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.xyz/ | 🇩🇪 | 😿 | -
 VepurOVK | https://vepurovk.xyz/ | 🇩🇪 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk)
+VepurOVK (for Russia) | https://vepurovk.fun/ | 🇩🇪 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk)
 
 ## Down instances
 Instance Name | Instance URL | Instance Location | Note
@@ -22,7 +23,7 @@ OpenVK (Official) | https://openvk.su/<br>https://openvk.uk/<br>http://openvk.xy
 VepurOVK | https://vepurovk.xyz/ | API access may be restricted due to [Cloudflare](https://github.com/openvk/openvk/wiki/Instances#cloudflare) | **🤖 Android**<br>[OpenVK Legacy](https://f-droid.org/packages/uk.openvk.android.legacy/)<br>[OpenVK Refresh](https://github.com/openvk/mobile-android-refresh)<br>**☕ J2ME**<br>[VK4ME](https://vk4me.crx.moe/) (Custom API mode)
 
 # Key
-## Cloudflare
+## Cloudflare/GreyWeb
 *todo: write something about it*
 
 ## Why do we need an instance without TLS encryption?
