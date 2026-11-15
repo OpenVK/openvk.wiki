@@ -1,6 +1,6 @@
 # List
 Instance Name | Instance URL | Instance Location | Note
---- | --- | --- | --- | ---
+--- | --- | --- | ---
 OpenVK (Official) | https://openvk.org/ | 🇩🇪 | -
 OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.xyz/ | 🇩🇪 | -
 VepurOVK | https://vepurovk.xyz/ | 🇩🇪 | [Modified engine](https://github.com/saursvepur/vepurovk)
