@@ -1,10 +1,10 @@
 # List
-Instance Name | Instance URL | Instance Location | [Cloudflare/GreyWeb](#cloudflare) | Note
+Instance Name | Instance URL | Instance Location | Note
 --- | --- | --- | --- | ---
-OpenVK (Official) | https://openvk.org/ | 🇩🇪 | 😿 | -
-OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.xyz/ | 🇩🇪 | 😿 | -
-VepurOVK | https://vepurovk.xyz/ | 🇩🇪 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk)
-VepurOVK (for Russia) | https://vepurovk.fun/ | 🇩🇪 | 😿 | [Modified engine](https://github.com/saursvepur/vepurovk)
+OpenVK (Official) | https://openvk.org/ | 🇩🇪 | -
+OpenVK (Official, [no TLS](#why-do-we-need-an-instance-without-tls-encryption)) | http://openvk.xyz/ | 🇩🇪 | -
+VepurOVK | https://vepurovk.xyz/ | 🇩🇪 | [Modified engine](https://github.com/saursvepur/vepurovk)
+VepurOVK (for Russia) | https://vepurovk.fun/ | 🇩🇪 | [Modified engine](https://github.com/saursvepur/vepurovk)
 
 ## Down instances
 Instance Name | Instance URL | Instance Location | Note
@@ -22,9 +22,5 @@ Instance Name | Instance URLs | API Limits | Compatible with
 OpenVK (Official) | https://openvk.org/<br>https://openvk.su/<br>http://openvk.xyz/ | API can be accessed via api.openvk.org domain | **🤖 Android**<br>[OpenVK Legacy](https://f-droid.org/packages/uk.openvk.android.legacy/)<br>[OpenVK Refresh](https://github.com/openvk/mobile-android-refresh)<br>**☕ J2ME**<br>[VK4ME](https://vk4me.crx.moe/)
 VepurOVK | https://vepurovk.xyz/ | API access may be restricted due to [Cloudflare](https://github.com/openvk/openvk/wiki/Instances#cloudflare) | **🤖 Android**<br>[OpenVK Legacy](https://f-droid.org/packages/uk.openvk.android.legacy/)<br>[OpenVK Refresh](https://github.com/openvk/mobile-android-refresh)<br>**☕ J2ME**<br>[VK4ME](https://vk4me.crx.moe/) (Custom API mode)
 
-# Key
-## Cloudflare/GreyWeb
-*todo: write something about it*
-
 ## Why do we need an instance without TLS encryption?
-*todo: augh*
+Some people are trying to reach our site from old devices that do not support modern encryption methods, hence we are providing an additional mirror without TLS encryption.
